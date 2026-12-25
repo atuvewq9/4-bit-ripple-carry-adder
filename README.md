@@ -16,11 +16,6 @@ A 4-bit Ripple Carry Adder implemented in Verilog HDL using structural modelling
 - Icarus Verilog
 - EPWave
 
-## Project Structure
-- full_adder.v
-- ripple_carry_adder.v
-- ripple_carry_adder_tb.v
-- waveform.png
 
 ## Working Principle
 Each full adder passes its carry output to the next stage, starting from the least significant bit.
